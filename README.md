@@ -12,7 +12,31 @@
 
 ## Sobre a SunDevLabs
 
-Desenvolvimento independente de jogos, mods e ferramentas. Trabalho com sistemas de roleplay, inteligência de NPCs, integração com funções nativas de jogos e arquitetura multiplayer. Meu foco é desenvolver experiências que façam sentido dentro do jogo, com atenção ao desempenho, à estabilidade e à jogabilidade.
+Desenvolvedor independente com atuação em **segurança de software, anti-cheat e desenvolvimento de jogos**. Trabalho com tecnologias de baixo nível no Windows, monitoramento de integridade, análise de software e desenvolvimento de sistemas multiplayer, com foco em segurança defensiva, estabilidade e desempenho.
+
+## Segurança e anti-cheat
+
+Desenvolvimento de soluções de proteção para jogos competitivos e ambientes Windows. Experiência com sistemas em user mode, pesquisa e desenvolvimento em kernel mode e análise de compatibilidade com mecanismos de segurança do sistema operacional.
+
+| Área | Atuação técnica |
+| :--- | :--- |
+| **Anti-cheat engineering** | Integridade de processos, módulos e memória; monitoramento de eventos e análise de sinais de risco. |
+| **Windows internals** | Inventário de drivers, serviços, módulos e eventos de carregamento; pesquisa de segurança em user mode e kernel mode. |
+| **Hardware & platform security** | TPM 2.0, Secure Boot, UEFI, VBS/HVCI, IOMMU e Kernel DMA Protection. |
+| **Security telemetry** | ETW, WMI, correlação de eventos, análise de integridade e diagnóstico de compatibilidade. |
+| **Software protection** | Assinatura de código, validação de integridade, hardening e pesquisa defensiva. |
+
+Desenvolvi também uma geração anterior de um monitor anti-cheat em Delphi, hoje descontinuada. A evolução do trabalho envolve C#, .NET, C++ e ferramentas de desenvolvimento para Windows.
+
+## Programas de desenvolvimento e pesquisa
+
+- **Microsoft Windows Hardware Developer Program** — experiência com o processo de qualificação no Partner Center para desenvolvimento de software e drivers Windows.
+- **Windows Driver Kit (WDK)** — desenvolvimento, testes e pesquisa de compatibilidade de drivers no Windows 10 e 11.
+- **Pesquisa de segurança** — testes autorizados, análise defensiva e divulgação responsável de vulnerabilidades.
+
+Referências oficiais: [Microsoft Hardware Developer Program](https://learn.microsoft.com/en-us/windows-hardware/drivers/dashboard/register-for-the-hardware-program) · [Windows Hardware Compatibility Program e assinatura de drivers](https://learn.microsoft.com/en-us/windows-hardware/drivers/dashboard).
+
+A participação em programas de desenvolvimento não implica certificação WHQL, aprovação de produtos ou vínculo empregatício com as respectivas organizações.
 
 ## Projetos
 
@@ -26,6 +50,11 @@ Desenvolvimento independente de jogos, mods e ferramentas. Trabalho com sistemas
 ## Tecnologias
 
 <p>
+  <img alt="C#" src="https://img.shields.io/badge/C%23-151b22?style=flat-square" />
+  <img alt=".NET" src="https://img.shields.io/badge/.NET-151b22?style=flat-square&logo=dotnet&logoColor=white" />
+  <img alt="Delphi" src="https://img.shields.io/badge/Delphi-151b22?style=flat-square&logo=delphi&logoColor=white" />
+  <img alt="Windows" src="https://img.shields.io/badge/Windows-151b22?style=flat-square" />
+  <img alt="WDK" src="https://img.shields.io/badge/WDK-151b22?style=flat-square" />
   <img alt="C++" src="https://img.shields.io/badge/C%2B%2B-151b22?style=flat-square&logo=cplusplus&logoColor=white" />
   <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-151b22?style=flat-square&logo=typescript&logoColor=3178C6" />
   <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-151b22?style=flat-square&logo=javascript&logoColor=F7DF1E" />
@@ -35,10 +64,11 @@ Desenvolvimento independente de jogos, mods e ferramentas. Trabalho com sistemas
   <img alt="Git" src="https://img.shields.io/badge/Git-151b22?style=flat-square&logo=git&logoColor=F05032" />
 </p>
 
-**Áreas técnicas:** C++, TypeScript, JavaScript, Node.js, HTML/Canvas, WebSocket, interfaces e integração nativa.
+**Áreas técnicas:** C++, C#, .NET, Delphi, XAML/WinUI, Windows SDK/WDK, ETW, WMI, TypeScript, JavaScript, Node.js, HTML/Canvas, WebSocket e integração nativa.
 
 ## Desenvolvimento atual
 
+- **Segurança e anti-cheat:** monitoramento de integridade, telemetria defensiva e compatibilidade com proteções do Windows.
 - **Solzinho:** interações policiais com movimentação livre, editor de carretas e descoberta de modelos de carga no mapa.
 - **Lumos Roleplay:** integração dos sistemas de mundo, economia e profissões multiplayer.
 - **Sun Beach:** estabilidade da rede e sincronização de entidades.
@@ -49,5 +79,5 @@ As versões em desenvolvimento podem conter limitações. Downloads, requisitos 
 
 <p align="center">
   <a href="https://sundevlabs.github.io/sundevlabs/"><strong>Explore a SunDevLabs</strong></a><br />
-  <sub>Projetos independentes · Games, roleplay, mods & tools</sub>
+  <sub>Security engineering · Game development · Mods & tools</sub>
 </p>
